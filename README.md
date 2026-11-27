@@ -1,0 +1,44 @@
+# Hi, I'm Javier Sanchis Muñoz 👋
+
+**Electronics engineer · Embedded systems · Remote sensing** — Valencia, Spain
+
+Senior electronics engineer with 20+ years designing high-reliability hardware:
+automotive ECUs and e-compressors for electrified vehicles, a radiation spectrometer
+flown on the International Space Station, UAV platforms and airborne sensor payloads.
+Currently working as an independent electronics design consultant and remote sensing
+specialist, while studying the **Multinational Master's Degree in Microelectronics
+(Embedded Systems)** at the Universitat de València.
+
+This profile collects my personal hardware, FPGA and embedded projects.
+
+## 🔧 Featured project
+
+**[doom-pynq-z2-baremetal](https://github.com/ikn00s/doom-pynq-z2-baremetal)** —
+the original DOOM running **bare-metal** on a PYNQ-Z2 (Zynq-7020): 720p HDMI generated
+in the programmable logic, ADAU1761 audio over I²S, stand-alone SD boot. Includes a full
+step-by-step lab guide in English and Spanish.
+
+## 🛠️ What I work with
+
+- **Hardware design:** Altium Designer / Altium 365, high-speed multilayer PCBs, EMC,
+  DFM / DFA / DFT — IPC Certified Interconnect Designer (CID / CID+)
+- **Embedded & FPGA:** C, bare-metal firmware (ARM Cortex-M, ESP32, Zynq-7000),
+  Verilog / VHDL, Vivado / SDK / Vitis, FreeRTOS
+- **Analysis & tools:** MATLAB / Simulink, LTspice / PSpice, Cadence Virtuoso, LabVIEW, Linux
+- **Remote sensing & UAS:** multispectral / thermal IR imaging, SAR, GNSS,
+  PX4 / ArduPilot, custom airborne payloads
+
+## 🛰️ Highlights
+
+- **ESA UTBI project:** designed the hardware and firmware of a CdZnTe radiation
+  spectrometer flown aboard the ISS (Soyuz TMA-9, 2006); the project received the
+  *Hans von Muldau Team Award* from the International Astronautical Federation.
+- **EU H2020 projects WADI and POnTE:** work package lead for airborne and UAV remote
+  sensing systems.
+- **MAHLE Electronics (2021–2026):** hardware layout for high-voltage automotive
+  power and control electronics.
+
+## 📫 Contact
+
+[javio@javio.org](mailto:javio@javio.org) ·
+[ORCID 0000-0001-6004-3588](https://orcid.org/0000-0001-6004-3588)
