@@ -41,4 +41,6 @@ step-by-step lab guide in English and Spanish.
 ## 📫 Contact
 
 [javio@javio.org](mailto:javio@javio.org) ·
+[LinkedIn](https://www.linkedin.com/in/javiosanchis/) ·
+[ResearchGate](https://www.researchgate.net/profile/Javier-Sanchis-Munoz) ·
 [ORCID 0000-0001-6004-3588](https://orcid.org/0000-0001-6004-3588)
