@@ -38,6 +38,15 @@ step-by-step lab guide in English and Spanish.
 - **MAHLE Electronics (2021–2026):** hardware layout for high-voltage automotive
   power and control electronics.
 
+## 🤖 Why I use AI
+
+Working with an AI assistant lets me reach places I could not reach on my own, or at
+least not in such a short time. I see it as an exoskeleton for the brain: the difference
+between ploughing with a hoe and ploughing with a tractor. The tractor does not decide
+what to sow or where; those decisions, running the work on the real tools and the
+responsibility for the result remain mine. That is why I always state which parts of my
+work were done with AI assistance: I do not intend to claim AI work as my own.
+
 ## 📫 Contact
 
 [javio@javio.org](mailto:javio@javio.org) ·
