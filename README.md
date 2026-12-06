@@ -17,12 +17,18 @@ This profile collects my personal hardware, FPGA and embedded projects.
 > In Spanish the joke works even better: no puedo actualizar mi «fotón» porque no
 > tengo ningún otro Photon a mano.
 
-## 🔧 Featured project
+## 🔧 Featured projects
 
 **[doom-pynq-z2-baremetal](https://github.com/ikn00s/doom-pynq-z2-baremetal)** —
 the original DOOM running **bare-metal** on a PYNQ-Z2 (Zynq-7020): 720p HDMI generated
 in the programmable logic, ADAU1761 audio over I²S, stand-alone SD boot. Includes a full
 step-by-step lab guide in English and Spanish.
+
+**[rtl-to-gds-complete-example](https://github.com/ikn00s/rtl-to-gds-complete-example)** —
+a complete digital ASIC flow for a countdown timer, from Verilog RTL to GDSII: functional and
+gate-level (SDF) simulation, logic synthesis with Cadence Genus and physical implementation
+with Innovus/Voltus in a 45 nm technology (gpdk045), with timing, power and IR-drop analysis.
+Includes step-by-step guides in English and Spanish.
 
 ## 🛠️ What I work with
 
