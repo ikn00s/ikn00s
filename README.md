@@ -11,6 +11,12 @@ specialist, while studying the **Multinational Master's Degree in Microelectroni
 
 This profile collects my personal hardware, FPGA and embedded projects.
 
+> 📸 *About the profile picture:* yes, it was taken in July 2006 at ESTEC, posing next
+> to a Foton (Photon) uncrewed space capsule. I would happily update it, but I have
+> never found another Photon to pose with, so this is still my best *photo-n*.
+> In Spanish the joke works even better: no puedo actualizar mi «fotón» porque no
+> tengo ningún otro Photon a mano.
+
 ## 🔧 Featured project
 
 **[doom-pynq-z2-baremetal](https://github.com/ikn00s/doom-pynq-z2-baremetal)** —
