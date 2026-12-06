@@ -1,5 +1,7 @@
 # Hi, I'm Javier Sanchis Muñoz 👋
 
+🇪🇸 [Versión en castellano](README.es.md)
+
 **Electronics engineer · Embedded systems · Remote sensing** — Valencia, Spain
 
 Senior electronics engineer with 20+ years designing high-reliability hardware:
