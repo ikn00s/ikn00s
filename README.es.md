@@ -11,7 +11,7 @@ y cargas útiles de sensores aerotransportados. Actualmente trabajo como consult
 independiente de diseño electrónico y especialista en teledetección, mientras estudio el
 **Máster Multinacional en Microelectrónica (Sistemas Embebidos)** de la Universitat de València.
 
-Este perfil reúne mis proyectos personales de hardware, FPGA y sistemas embebidos.
+Este perfil reúne mis proyectos personales de hardware, FPGA, sistemas embebidos y teledetección.
 
 > 📸 *Sobre la foto de perfil:* sí, está tomada en julio de 2006 en ESTEC, posando junto
 > a una cápsula espacial no tripulada Foton (Photon). La actualizaría encantado, pero
@@ -31,6 +31,13 @@ GDSII: simulación funcional y a nivel de puertas (SDF), síntesis lógica con C
 implementación física con Innovus/Voltus en una tecnología de 45 nm (gpdk045), con análisis
 de tiempos, consumo y caída de tensión (IR drop). Incluye guías paso a paso en inglés y en
 castellano.
+
+**[WadiLeaksPY](https://github.com/ikn00s/WadiLeaksPY)** —
+detección de fugas de agua con imágenes térmicas y multiespectrales mediante el método del índice
+temperatura–vegetación (triángulo/trapecio): nueva versión en Python del software que escribí para
+el proyecto europeo H2020 WADI, usado en los artículos de *Sensors* (2022) e IGARSS 2019/2020.
+Cadena de procesado GeoTIFF validada frente al código MATLAB original, con bordes húmedo y seco
+automáticos y corregistro automático de ortomosaicos térmicos y multiespectrales.
 
 ## 🛠️ Con qué trabajo
 

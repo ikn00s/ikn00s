@@ -11,7 +11,7 @@ Currently working as an independent electronics design consultant and remote sen
 specialist, while studying the **Multinational Master's Degree in Microelectronics
 (Embedded Systems)** at the Universitat de València.
 
-This profile collects my personal hardware, FPGA and embedded projects.
+This profile collects my personal hardware, FPGA, embedded and remote sensing projects.
 
 > 📸 *About the profile picture:* yes, it was taken in July 2006 at ESTEC, posing next
 > to a Foton (Photon) uncrewed space capsule. I would happily update it, but I have
@@ -31,6 +31,13 @@ a complete digital ASIC flow for a countdown timer, from Verilog RTL to GDSII: f
 gate-level (SDF) simulation, logic synthesis with Cadence Genus and physical implementation
 with Innovus/Voltus in a 45 nm technology (gpdk045), with timing, power and IR-drop analysis.
 Includes step-by-step guides in English and Spanish.
+
+**[WadiLeaksPY](https://github.com/ikn00s/WadiLeaksPY)** —
+water-leak detection with thermal and multispectral imagery using the Temperature–Vegetation
+Index (triangle/trapezoid) method: a new Python version of the software I wrote for the EU H2020
+project WADI, used in the *Sensors* (2022) and IGARSS 2019/2020 papers. GeoTIFF processing chain
+validated against the original MATLAB code, with automatic wet/dry edges and automatic
+co-registration of thermal and multispectral orthomosaics.
 
 ## 🛠️ What I work with
 
