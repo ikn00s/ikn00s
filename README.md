@@ -43,10 +43,11 @@ co-registration of thermal and multispectral orthomosaics.
 
 **PolyGEMS** *(private repository, design phase)* —
 a visual, block-based environment for science and engineering. Each block is a **GEM**, and GEMs
-are wired together to build processing chains for images, maps, signals, sound and laboratory
-measurements. Two ideas drive it: no black boxes, so you can always see how a result was obtained,
-and engineering-grade traceability without losing scientific flexibility. Written in Rust, for
-Windows and Linux.
+are wired together to build processing chains for all kinds of data: for example, images, maps,
+signals, sound or laboratory measurements. It is built around four axes: **science**, without
+borders between disciplines; **transparency**, with no black boxes; **traceability**, with
+engineering rigour; and **humanism**, technology at the service of people and never for military
+use. Written in Rust, for Windows and Linux.
 
 ## 🛠️ What I work with
 

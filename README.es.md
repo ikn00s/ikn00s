@@ -43,10 +43,11 @@ automáticos y corregistro automático de ortomosaicos térmicos y multiespectra
 
 **PolyGEMS** *(repositorio privado, en fase de diseño)* —
 un entorno visual por bloques para ciencia e ingeniería. Cada bloque es un **GEM**, y los GEMs se
-conectan con cables para construir cadenas de procesado de imágenes, mapas, señales, sonido y
-medidas de laboratorio. Dos ideas lo guían: sin cajas negras, para saber siempre cómo se ha
-obtenido cada resultado, y trazabilidad de ingeniería, sin quitar flexibilidad científica.
-Escrito en Rust, para Windows y Linux.
+conectan con cables para construir cadenas de procesado con todo tipo de datos: por ejemplo,
+imágenes, mapas, señales, sonido o medidas de laboratorio. Se articula en cuatro ejes: **ciencia**,
+sin fronteras entre disciplinas; **transparencia**, sin cajas negras; **trazabilidad**, con el rigor
+de la ingeniería; y **humanismo**, tecnología al servicio de las personas y nunca para usos
+militares. Escrito en Rust, para Windows y Linux.
 
 ## 🛠️ Con qué trabajo
 
