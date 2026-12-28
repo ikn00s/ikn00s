@@ -39,6 +39,15 @@ el proyecto europeo H2020 WADI, usado en los artículos de *Sensors* (2022) e IG
 Cadena de procesado GeoTIFF validada frente al código MATLAB original, con bordes húmedo y seco
 automáticos y corregistro automático de ortomosaicos térmicos y multiespectrales.
 
+## 🚧 En desarrollo
+
+**PolyGEMS** *(repositorio privado, en fase de diseño)* —
+un entorno visual por bloques para ciencia e ingeniería. Cada bloque es un **GEM**, y los GEMs se
+conectan con cables para construir cadenas de procesado de imágenes, mapas, señales, sonido y
+medidas de laboratorio. Dos ideas lo guían: sin cajas negras, para saber siempre cómo se ha
+obtenido cada resultado, y trazabilidad de ingeniería, sin quitar flexibilidad científica.
+Escrito en Rust, para Windows y Linux.
+
 ## 🛠️ Con qué trabajo
 
 - **Diseño hardware:** Altium Designer / Altium 365, PCBs multicapa de alta velocidad, EMC,

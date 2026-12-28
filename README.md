@@ -39,6 +39,15 @@ project WADI, used in the *Sensors* (2022) and IGARSS 2019/2020 papers. GeoTIFF 
 validated against the original MATLAB code, with automatic wet/dry edges and automatic
 co-registration of thermal and multispectral orthomosaics.
 
+## 🚧 In development
+
+**PolyGEMS** *(private repository, design phase)* —
+a visual, block-based environment for science and engineering. Each block is a **GEM**, and GEMs
+are wired together to build processing chains for images, maps, signals, sound and laboratory
+measurements. Two ideas drive it: no black boxes, so you can always see how a result was obtained,
+and engineering-grade traceability without losing scientific flexibility. Written in Rust, for
+Windows and Linux.
+
 ## 🛠️ What I work with
 
 - **Hardware design:** Altium Designer / Altium 365, high-speed multilayer PCBs, EMC,
